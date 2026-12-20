@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.25"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
@@ -10,12 +10,12 @@ readme = "README.md"
 authors = [
   { name = "vv111y" }
 ]
-license = { text = "MIT" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.8"
 keywords = ["git", "git-filter-repo", "bundle", "subtree", "history"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
   "Environment :: Console",
   "Topic :: Software Development :: Version Control :: Git",
 ]
